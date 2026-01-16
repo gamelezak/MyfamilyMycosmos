@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Личный кабинет</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><img src="logo.png" alt=""></a>
+    <a href="#" class="btn">Выйти</a>
+  </div>
+</header>
+
+<section>
+  <div class="container" style="height: 100vh;">
+    <h2>Запись на конкурс</h2>
+
+    <form class="account-form">
+
+      <label>Конкурс</label>
+      <select required>
+        <option>Выберите конкурс</option>
+      </select>
+
+      <label>Дата</label>
+      <input type="date" value="2024-07-08" min="2024-07-08" max="2024-07-08" required>
+
+      <label>Время</label>
+      <input type="time" min="09:00" max="21:00" required>
+
+      <label>Количество участников</label>
+      <input type="number" min="1" max="10" required>
+
+      <button type="submit">Записаться</button>
+
+    </form>
+  </div>
+</section>
+<footer class="footer" id="footer">
+  <div class="container footer-grid">
+
+    <div class="contacts">
+      Телефон: <a href="tel:+74842234567">+7 (4842) 23-45-67</a><br>
+      Email: <a href="mailto:family@cosmos.ru">family@cosmos.ru</a>
+    </div>
+
+    <nav class="footer-nav">
+      <a href="index.html">Главная</a>
+      <a href="index-light.html">Главная-светлая</a>
+      <a href="registration.html">Регистрация</a>
+      <a href="competition.html">Конкурс</a>
+      <a href="account.html">Личный кабинет</a>
+      <a href="404.html">404</a>
+      <a href="schedule.html">Расписание конкурсов</a>
+    </nav>
+
+  </div>
+</footer>
+</body>
+</html>

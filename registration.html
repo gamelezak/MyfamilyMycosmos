@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Регистрация</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><img src="logo.png" alt=""></a>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <h2>Регистрация</h2>
+
+    <form class="register-form">
+
+      <input type="email" placeholder="E-mail" required>
+      <input type="text" placeholder="Имя" required>
+      <input type="text" placeholder="Фамилия" required>
+
+      <label>Возраст:</label>
+      <input type="number" min="0" max="120" required>
+      <input type="range" min="0" max="120">
+
+      <div>
+        <label><input type="radio" name="gender" required> Мужской</label>
+        <label><input type="radio" name="gender"> Женский</label>
+      </div>
+
+      <input type="password" placeholder="Пароль" required>
+      <input type="password" placeholder="Повтор пароля" required>
+
+      <label class="upload-box">
+        Загрузить семейное фото
+        <input type="file" accept="image/*" required>
+      </label>
+
+      <h3>Члены семьи</h3>
+
+      <div class="family-member">
+        <input type="text" placeholder="Фамилия">
+        <input type="text" placeholder="Имя">
+        <input type="number" placeholder="Возраст">
+        <select>
+          <option>Пол</option>
+          <option>Мужской</option>
+          <option>Женский</option>
+        </select>
+        <button type="button">Удалить</button>
+      </div>
+
+      <button type="button">Добавить члена семьи</button>
+
+      <label>
+        <input type="checkbox" required>
+        Согласен на обработку персональных данных
+      </label>
+
+      <button type="submit">Зарегистрироваться</button>
+
+      <div class="form-messages">
+        <p class="success">Регистрация прошла успешно</p>
+        <p class="error">Данные заполнены некорректно</p>
+        <p class="warning">Заполните все обязательные поля</p>
+      </div>
+
+    </form>
+  </div>
+</section>
+<footer class="footer" id="footer">
+  <div class="container footer-grid">
+
+    <div class="contacts">
+      Телефон: <a href="tel:+74842234567">+7 (4842) 23-45-67</a><br>
+      Email: <a href="mailto:family@cosmos.ru">family@cosmos.ru</a>
+    </div>
+
+    <nav class="footer-nav">
+      <a href="index.html">Главная</a>
+      <a href="index-light.html">Главная-светлая</a>
+      <a href="registration.html">Регистрация</a>
+      <a href="competition.html">Конкурс</a>
+      <a href="account.html">Личный кабинет</a>
+      <a href="404.html">404</a>
+      <a href="schedule.html">Расписание конкурсов</a>
+    </nav>
+
+  </div>
+</footer>
+</body>
+</html>

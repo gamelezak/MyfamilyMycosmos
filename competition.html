@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Описание конкурса</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    @media print {
+      header, footer, .color, .stats { display: none; }
+      body { background: white; color: black; }
+      img { filter: grayscale(100%); }
+      .print-review { display: block; }
+    }
+    .print-review { display:none; margin-top:40px; border-top:2px solid #000; }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><img src="logo.png" alt=""></a>
+  </div>
+</header>
+
+<section>
+  <div class="container" style="height: 100vh;">
+    <h2>Конкурс</h2>
+
+    <img src="test.jpeg" alt=""class="compet-img">
+
+    <p>
+      Описание конкурса
+    </p>
+
+    <div class="stats">
+      <div class="rating">
+        <img src="fullstar.svg">
+            <img src="fullstar.svg">
+            <img src="fullstar.svg">
+            <img src="fullstar.svg">
+            <img src="emptystar.svg">
+      </div>
+      <p>124 участника</p>
+    </div>
+
+    <div class="print-review">
+      <h3>Отзыв участника</h3>
+      <p>Очень тёплый, душевный конкурс для всей семьи...</p>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer" id="footer">
+  <div class="container footer-grid">
+
+    <div class="contacts">
+      Телефон: <a href="tel:+74842234567">+7 (4842) 23-45-67</a><br>
+      Email: <a href="mailto:family@cosmos.ru">family@cosmos.ru</a>
+    </div>
+
+    <nav class="footer-nav">
+      <a href="index.html">Главная</a>
+      <a href="index-light.html">Главная-светлая</a>
+      <a href="registration.html">Регистрация</a>
+      <a href="competition.html">Конкурс</a>
+      <a href="account.html">Личный кабинет</a>
+      <a href="404.html">404</a>
+      <a href="schedule.html">Расписание конкурсов</a>
+    </nav>
+
+  </div>
+</footer>
+
+</body>
+</html>
